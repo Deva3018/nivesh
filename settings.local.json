@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(python3)",
+      "Bash(node --check C:/Users/deval/OneDrive/Desktop/Genztrade/nivesh.html)",
+      "Bash(node --check nivesh.html)",
+      "Bash(node --check nivesh_script_check.js)",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}
